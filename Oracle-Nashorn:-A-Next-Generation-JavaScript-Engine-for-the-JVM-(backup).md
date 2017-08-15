@@ -30,9 +30,8 @@ Evaluating it is as simple as this:
 $ jjs hello.js
 Hello Nashorn!
 $
-```
- 
-```
+
+----
 var data = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 
 var filtered = data.filter(function(i) {
@@ -45,8 +44,7 @@ var sumOfFiltered = filtered.reduce(function(acc, next) {
 }, 0);
 print(sumOfFiltered); 
 
-```
-Listing 1
+```**Listing 1**
 
 Oracle Nashorn is an ECMA-compliant implementation of the language; hence, we can run more-elaborate snippets, such as the one shown in Listing 1, which prints a filtered list in which only the even numbers remain from the original list. It also prints the sum of those even numbers:  
 
