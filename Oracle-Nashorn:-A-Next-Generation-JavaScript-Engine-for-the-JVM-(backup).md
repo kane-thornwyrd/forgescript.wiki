@@ -4,6 +4,7 @@ by Julien Ponge
 _Scenarios for using Oracle Nashorn as a command-line tool and as an embedded interpreter in Java applications_
 
 _Originally published in the January/February 2014 issue of [Java Magazine](http://www.oracle.com/technetwork/java/javamagazine/index.html)._
+_ http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html _
 
 
 Until Java SE 7, JDKs shipped with a JavaScript scripting engine based on Mozilla Rhino. Java SE 8 will instead ship with a new engine called Oracle Nashorn, which is based on JSR 292 and invokedynamic. It provides better compliance with the ECMA normalized JavaScript specification and better runtime performance through invokedynamic-bound call sites.
@@ -31,7 +32,6 @@ $ jjs hello.js
 Hello Nashorn!
 $
 
-----
 var data = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 
 var filtered = data.filter(function(i) {
@@ -43,28 +43,24 @@ var sumOfFiltered = filtered.reduce(function(acc, next) {
   return acc + next;
 }, 0);
 print(sumOfFiltered); 
-
 ```
 **Listing 1**
 
 Oracle Nashorn is an ECMA-compliant implementation of the language; hence, we can run more-elaborate snippets, such as the one shown in Listing 1, which prints a filtered list in which only the even numbers remain from the original list. It also prints the sum of those even numbers:  
-
+```
 2,4,6,8,10
 30 
-
+```
 
 While Oracle Nashorn runs ECMA-compliant JavaScript, it is important to note that objects normally accessible in a web browser are not available, for example, console, window, and so on.
 Scripting Extensions
 
 If you run jjs -help to get a comprehensive list of the jjs command-line tool commands, you will notice a few interesting features: 
 
-    It can run scripts as JavaFX applications.
-
-    JavaScript strict mode can be activated.
-
-    Additional classpath elements can be specified for the Java Virtual Machine (JVM).
-
-    An intriguing scripting mode can be enabled. 
+- It can run scripts as JavaFX applications.
+- JavaScript strict mode can be activated.
+- Additional classpath elements can be specified for the Java Virtual Machine (JVM).
+- An intriguing scripting mode can be enabled. 
 
 The scripting mode is interesting if you plan to take advantage of jjs to run system scripts written in JavaScript, just as you would do in Python, Ruby, or Bash. The scripting mode mainly consists of two language extensions: heredocs and shell invocations. 
 
