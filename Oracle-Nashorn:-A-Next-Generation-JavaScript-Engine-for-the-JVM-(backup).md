@@ -4,6 +4,7 @@ by Julien Ponge
 _Scenarios for using Oracle Nashorn as a command-line tool and as an embedded interpreter in Java applications_
 
 _Originally published in the January/February 2014 issue of [Java Magazine](http://www.oracle.com/technetwork/java/javamagazine/index.html)._
+
 _ http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html _
 
 
