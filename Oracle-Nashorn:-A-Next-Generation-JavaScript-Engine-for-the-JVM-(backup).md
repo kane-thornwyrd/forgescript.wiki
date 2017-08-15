@@ -5,7 +5,7 @@ _Scenarios for using Oracle Nashorn as a command-line tool and as an embedded in
 
 _Originally published in the January/February 2014 issue of [Java Magazine](http://www.oracle.com/technetwork/java/javamagazine/index.html)._
 
-_ http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html _
+_http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html_
 
 
 Until Java SE 7, JDKs shipped with a JavaScript scripting engine based on Mozilla Rhino. Java SE 8 will instead ship with a new engine called Oracle Nashorn, which is based on JSR 292 and invokedynamic. It provides better compliance with the ECMA normalized JavaScript specification and better runtime performance through invokedynamic-bound call sites.
